@@ -3,7 +3,7 @@ function updateClock(){const el=document.querySelector('#clock');if(el){const d=
 
 try{if(sessionStorage.getItem('sidebarCompact')==='true'){document.body.classList.add('compact');const b=document.querySelector('#collapse');b.textContent='›';b.setAttribute('aria-expanded','false');b.setAttribute('aria-label','Expand sidebar')}}catch(e){}
 
-const legacyRoutes={"home": "/", "writing": "/portfolio/", "websites": "/websites-apps/", "data": "/research/", "about": "/about/", "contact": "/contact/"}; function followLegacyHash(){const id=location.hash.slice(1);if(Object.prototype.hasOwnProperty.call(legacyRoutes,id)){const target=legacyRoutes[id];if(location.pathname!==target)location.replace(target);else history.replaceState(null,'',target+location.search);}}window.addEventListener('hashchange',followLegacyHash);followLegacyHash();
+const legacyRoutes={"home": "/", "writing": "/portfolio/", "websites": "/apps/", "data": "/research/", "about": "/about/", "contact": "/contact/"}; function followLegacyHash(){const id=location.hash.slice(1);if(Object.prototype.hasOwnProperty.call(legacyRoutes,id)){const target=legacyRoutes[id];if(location.pathname!==target)location.replace(target);else history.replaceState(null,'',target+location.search);}}window.addEventListener('hashchange',followLegacyHash);followLegacyHash();
 
 document.addEventListener("keydown",e=>{if(e.key==="Escape"&&document.body.classList.contains("menu-open")){document.body.classList.remove("menu-open");const b=document.querySelector("#menu");b.setAttribute("aria-expanded","false");b.focus()}});
 
