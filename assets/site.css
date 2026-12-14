@@ -665,3 +665,6 @@ main .intro p.page-summary {margin:0;}
 .built-grid .websites-panel .built-card:is(:hover,:focus-visible) {
   border-color:#ffe3a0!important;
 }
+
+/* Center the return control in the focused category view. */
+.portfolio-focus-heading{justify-content:center!important;}
